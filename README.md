@@ -17,7 +17,7 @@ Buenos Aires, Argentina 🇦🇷
 
 ## 👩🏻‍💻 Sobre mí | About Me
 
-### 🇦🇷 Español
+### Español
 
 ¡Hola! Soy Andrea Alvarado, Técnica en Programación, graduada de una escuela técnica con orientación en desarrollo de software y actualmente estudiante de Ingeniería en Informática.
 
@@ -25,7 +25,7 @@ Me interesa el desarrollo de software, especialmente el desarrollo web, la progr
 
 Disfruto aprender nuevas tecnologías, desarrollar proyectos y transformar ideas en soluciones funcionales. Me encuentro en constante formación, buscando fortalecer mis habilidades técnicas y crecer profesionalmente en el mundo de la informática.
 
-### 🇬🇧 English
+### English
 
 Hi! I'm Andrea Alvarado, a Programming Technician graduated from a technical high school specializing in software development, and currently a Computer Engineering student.
 
