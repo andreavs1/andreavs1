@@ -1,18 +1,21 @@
+
 # ¡Hola! Soy Andrea Alvarado 👋
 
-### 💻 Técnico en Programación | Desarrolladora Web
+### 💻 Técnica en Programación | Web Developer
 
 📍 Buenos Aires, Argentina 🇦🇷
 
-Soy estudiante de último año de una escuela técnica con orientación en Programación. Me interesa el desarrollo de software, especialmente el desarrollo web y la gestión de bases de datos.
+Soy Técnica en Programación, graduada de una escuela técnica con orientación en desarrollo de software.
 
-Me gusta aprender nuevas tecnologías, desarrollar proyectos y convertir ideas en soluciones funcionales.
+Me interesa el desarrollo de aplicaciones web, la programación backend y la gestión de bases de datos. Disfruto aprender nuevas tecnologías, desarrollar proyectos y transformar ideas en soluciones funcionales.
+
+Me encuentro en constante aprendizaje, buscando fortalecer mis habilidades técnicas y adquirir nuevos conocimientos en el mundo del desarrollo de software.
 
 ---
 
 ### 🚀 Tecnologías y herramientas
 
-**Lenguajes y desarrollo**
+**Lenguajes de programación y desarrollo**
 
 - PHP
 - HTML5
@@ -44,16 +47,27 @@ Plataforma web orientada a estudiantes de escuelas técnicas, diseñada para fac
 
 ### 📚 Actualmente aprendiendo
 
-- Desarrollo web
+- Desarrollo web y backend
 - Bases de datos y consultas SQL
-- Programación y resolución de problemas
-- Nuevas herramientas y tecnologías
+- Buenas prácticas de programación
+- Nuevas tecnologías y herramientas de desarrollo
+
+---
+
+### 🎯 Intereses profesionales
+
+- Desarrollo de software
+- Desarrollo web
+- Backend
+- Gestión de bases de datos
+- Tecnología y educación
 
 ---
 
 ### 📊 GitHub
 
-¡Gracias por visitar mi perfil! 
+¡Gracias por visitar mi perfil!
 
-Siempre estoy abierta a aprender, compartir conocimientos y participar en nuevos proyectos.
+Siempre estoy abierta a nuevos desafíos, oportunidades de aprendizaje y proyectos en los que pueda aportar mis conocimientos y seguir creciendo profesionalmente.
+
 
